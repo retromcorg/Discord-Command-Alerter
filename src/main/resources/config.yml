@@ -11,3 +11,9 @@ register-channel-id: "CHANNEL_ID_HERE"
 
 # Channel for dog kills (player kills a tamed dog they don't own)
 dog-kill-channel-id: "CHANNEL_ID_HERE"
+
+# Channel for container changes: what a player added to or took from a chest, dispenser or furnace
+chest-channel-id: "CHANNEL_ID_HERE"
+
+# Channel for ChestShop transactions
+chestshop-channel-id: "CHANNEL_ID_HERE"
